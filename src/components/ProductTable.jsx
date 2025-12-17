@@ -1,4 +1,6 @@
 
+import ProductRow from "./ProductRow";
+
 function ProductTable({ productsList, filteredList, filterCheck }) {
     return (
         <table className="table table-bordered table-striped mx-auto w-50">
@@ -12,12 +14,7 @@ function ProductTable({ productsList, filteredList, filterCheck }) {
                 .filter((product) => product.name.toLowerCase().includes(filteredList))
                 .filter((product) => filterCheck ? product.inStock : product.id.includes(""))
                 .map((products) => (
-                    <tbody key={products.id}>
-                        <tr>
-                            <td style={{color: !products.inStock && 'red'}}>{products.name}</td>
-                            <td>{products.price}</td>
-                        </tr>
-                    </tbody>
+                    <ProductRow product={products}></ProductRow>
             ))}
         </table>
     );
