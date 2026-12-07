@@ -1,0 +1,9 @@
+.product th {
+    padding: 10px;
+    border-bottom: 1px solid rgb(159, 159, 159);
+    font-weight: 400;
+}
+
+.outOfStock th {
+    color: red;
+}
