@@ -1,0 +1,14 @@
+.table {
+    display: flex;
+    justify-content: center;
+}
+
+.productTable {
+    width: 90%;
+    margin-top: 30px;
+}
+
+.productTable thead {
+    background-color: gray;
+    height: 50px;
+}
