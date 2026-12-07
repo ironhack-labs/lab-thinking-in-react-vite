@@ -31,7 +31,7 @@ function ProductsPage() {
         if (event.target.checked === true) {
             setIsSearching(true)
             setBeforeFilter(searchProducts)
-            setSearchProducts(searchProducts.filter((product) => !product.inStock))
+            setSearchProducts(searchProducts.filter((product) => product.inStock))
         }
 
         if (event.target.checked === false && search!== "") {
