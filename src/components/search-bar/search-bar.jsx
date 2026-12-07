@@ -1,10 +1,20 @@
-function SearchBar () {
+import { useState } from "react"
+
+function SearchBar ({search, onSearching, onCheckbox}) {
+
     return <>
         <div className="searchBar">
             <label> Search </label>
-            <input type="text" />
+            <input 
+            type="text"
+            value={search}
+            onChange={onSearching}
+             />
             <div className="checkBox">
-                <input type="checkbox" />
+                <input 
+                type="checkbox"
+                onChange={(event) => onCheckbox(event)}
+                 />
                 <label> Only show products in stock </label>
             </div>
         </div>
